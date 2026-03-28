@@ -1,0 +1,41 @@
+.conteiner {
+    border-radius: 1rem;
+    display: flex; 
+    gap: 4rem;
+    height: auto; 
+    min-height: 20rem; 
+    margin: 15px auto 0;
+    padding: 2rem; 
+    align-items: center; 
+    font-family: 'Franklin Gothic Medium', 'Arial';
+}
+
+.avatar {
+    height: 15rem; 
+    border-radius: 10px; 
+    object-fit: cover;
+}
+
+.cardText {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    text-align: left;
+}
+
+.descricao {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin: 1rem 0; 
+    text-align: justify;
+}
+
+.button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px; 
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content; 
+}
